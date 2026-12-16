@@ -1,0 +1,11 @@
+torch
+transformers
+accelerate
+bitsandbytes
+opencv-python
+numpy
+pandas
+Pillow
+gradio
+scikit-image
+rank-bm25
